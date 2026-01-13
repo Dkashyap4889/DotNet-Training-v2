@@ -1,0 +1,7 @@
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\bin\Debug\Generics_FileIO_Exception_Assignment.exe.config
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\bin\Debug\Generics_FileIO_Exception_Assignment.exe
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\bin\Debug\Generics_FileIO_Exception_Assignment.pdb
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\obj\Debug\Generics_FileIO_Exception_Assignment.csproj.AssemblyReference.cache
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\obj\Debug\Generics_FileIO_Exception_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\obj\Debug\Generics_FileIO_Exception_Assignment.exe
+C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\obj\Debug\Generics_FileIO_Exception_Assignment.pdb
