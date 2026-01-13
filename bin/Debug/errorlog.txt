@@ -1,0 +1,21 @@
+﻿=================================
+DateTime : 1/13/2026 3:19:36 PM
+Type     : ArgumentException
+Message  : Please enter a valid number
+StackTrace:
+   at Generics_FileIO_Exception_Assignment.ConsoleApplication`1.ProcessInput() in C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\Program.cs:line 187
+
+=================================
+DateTime : 1/13/2026 3:19:37 PM
+Type     : ArgumentException
+Message  : Please enter a valid number
+StackTrace:
+   at Generics_FileIO_Exception_Assignment.ConsoleApplication`1.ProcessInput() in C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\Program.cs:line 187
+
+=================================
+DateTime : 1/13/2026 3:19:37 PM
+Type     : ArgumentException
+Message  : Please enter a valid number
+StackTrace:
+   at Generics_FileIO_Exception_Assignment.ConsoleApplication`1.ProcessInput() in C:\Users\dkashyap\source\repos\Generics_FileIO_Exception_Assignment\Program.cs:line 187
+
